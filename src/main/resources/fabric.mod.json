@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "acmenu",
+  "version": "1.0",
+  "name": "AutoCrystal Menu",
+  "environment": "client",
+  "entrypoints": { "client": ["acmenu.AcMenu"] },
+  "depends": { "minecraft": "1.21.4", "fabric-api": "*" }
+}
